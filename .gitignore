@@ -1,0 +1,20 @@
+#######################################################
+# Tells git which files and folder to ignore when adding into git
+########################################################
+
+
+# Environment variables and secrets
+.env
+
+# Virtual environments
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Generated SQLite databases (recreated from schema.sql)
+*.db
+
+# Tool-generated runtime files (not project code)
+.github/modernize/

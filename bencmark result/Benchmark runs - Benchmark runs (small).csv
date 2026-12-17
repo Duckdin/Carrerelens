@@ -1,0 +1,43 @@
+﻿Model,,gliner-community/gliner_small-v2.5,,,,,,,,,,,,
+Base labels,,"programming language, query language, software library, software framework, software tool, cloud platform, machine learning technique, statistical method, technical skill",,,,,,,,,,,,
+Extra labels,,"job title (its matches get thrown away), operating system, database technology, software architecture, software development methodology, software testing technique, data engineering technique, cybersecurity technique, technical concept",,,,,,,,,,,,
+Your pick,,"Base + job title + cybersecurity technique, threshold 0.45 (OPTIMIZED_LABELS in gliner_extractor.py)",,,,,,,,,,,,
+Timing,,"Seconds the model took to read all 39 job ads (Total time) and on average per ad. These were fairly steady: 33 of the 35 model runs took 4.5 to 6.0 s, and the same setup, run twice (#21 and #32), took 4.7 s and 4.6 s. The slowest were #23 (6.6 s) and #2 (6.6 s).",,,,,,,,,,,,
+,,,,,,,,,,,,,,
+Rank,Model,Experiment,Labels used,Threshold,F1,Precision,Recall,TP,FP,FN,Total time (s),Avg per ad (s),Run #,Note
+1,small,7. Final threshold tuning,Base + job title + cybersecurity,0.45,0.870,0.876,0.863,297,42,47,4.86,0.125,24,Best small run. 30 job ads had errors
+2,small,7. Final threshold tuning,Base + job title + cybersecurity,0.4,0.869,0.860,0.878,302,49,42,6.63,0.170,23,
+3,small,7. Final threshold tuning,Base + job title + cybersecurity + data engineering,0.55,0.868,0.869,0.866,298,45,46,4.54,0.117,33,
+4,small,6. Forward selection,Base + job title + cybersecurity + data engineering,0.5,0.867,0.860,0.875,301,49,43,4.72,0.121,21,Same setup as run #32
+4,small,7. Final threshold tuning,Base + job title + cybersecurity + data engineering,0.5,0.867,0.860,0.875,301,49,43,4.63,0.119,32,Same setup as run #21
+6,small,4. One label at a time,Base + job title + cybersecurity,0.5,0.867,0.883,0.852,293,39,51,4.96,0.127,17,Same setup as run #25
+6,small,7. Final threshold tuning,Base + job title + cybersecurity,0.5,0.867,0.883,0.852,293,39,51,4.62,0.119,25,Same setup as run #17
+8,small,7. Final threshold tuning,Base + job title + cybersecurity,0.55,0.867,0.895,0.840,289,34,55,4.48,0.115,26,
+9,small,7. Final threshold tuning,Base + job title + cybersecurity + data engineering,0.6,0.863,0.887,0.840,289,37,55,4.68,0.120,34,
+10,small,6. Forward selection,Base + job title + cybersecurity + dev methodology,0.5,0.863,0.859,0.866,298,49,46,4.66,0.119,20,
+11,small,4. One label at a time,Base + job title + dev methodology,0.5,0.861,0.858,0.863,297,49,47,4.89,0.125,14,
+12,small,7. Final threshold tuning,Base + job title + cybersecurity + data engineering,0.45,0.861,0.842,0.881,303,57,41,4.71,0.121,31,
+13,small,4. One label at a time,Base + job title + data engineering,0.5,0.859,0.858,0.860,296,49,48,4.93,0.126,16,
+14,small,6. Forward selection,Base + job title + cybersecurity + software testing,0.5,0.858,0.862,0.855,294,47,50,4.66,0.120,22,
+15,small,4. One label at a time,Base + job title + software testing,0.5,0.858,0.864,0.852,293,46,51,4.58,0.117,15,
+16,small,7. Final threshold tuning,Base + job title + cybersecurity,0.6,0.857,0.901,0.817,281,31,63,4.67,0.120,27,
+17,small,2. Job title filter,Base + job title,0.5,0.856,0.885,0.828,285,37,59,5.22,0.134,9,Biggest gain from tuning: wrong picks fell from 58 to 37
+18,small,7. Final threshold tuning,Base + job title + cybersecurity + data engineering,0.4,0.856,0.819,0.895,308,68,36,4.58,0.117,30,
+19,small,4. One label at a time,Base + job title + operating system,0.5,0.854,0.885,0.826,284,37,60,5.44,0.139,11,
+20,small,4. One label at a time,Base + job title + software architecture,0.5,0.850,0.853,0.846,291,50,53,5.21,0.134,13,
+21,small,4. One label at a time,Base + job title + database technology,0.5,0.849,0.874,0.826,284,41,60,5.31,0.136,12,
+22,small,4. One label at a time,Base + job title + technical concept,0.5,0.848,0.828,0.869,299,62,45,4.74,0.121,18,
+23,small,7. Final threshold tuning,Base + job title + cybersecurity + data engineering,0.65,0.848,0.891,0.808,278,34,66,4.60,0.118,35,
+24,small,5. Combine promising labels,Base + job title + 4 promising extras,0.5,0.846,0.824,0.869,299,64,45,4.85,0.124,19,
+25,small,7. Final threshold tuning,Base + job title + cybersecurity,0.65,0.845,0.907,0.791,272,28,72,4.50,0.116,28,
+26,small,1. Threshold test,Base,0.5,0.831,0.831,0.831,286,58,58,5.23,0.134,4,Before tuning. 34 job ads had errors
+27,small,7. Final threshold tuning,Base + job title + cybersecurity + data engineering,0.7,0.826,0.889,0.770,265,33,79,4.84,0.124,36,
+28,small,1. Threshold test,Base,0.4,0.825,0.810,0.840,289,68,55,4.97,0.127,3,
+29,small,7. Final threshold tuning,Base + job title + cybersecurity,0.7,0.823,0.912,0.750,258,25,86,4.77,0.122,29,
+30,small,1. Threshold test,Base,0.6,0.814,0.835,0.794,273,54,71,4.90,0.126,5,
+31,small,3. All extra labels,Base + job title + all 8 extras,0.5,0.804,0.727,0.898,309,116,35,5.97,0.153,10,
+32,small,1. Threshold test,Base,0.3,0.803,0.758,0.855,294,94,50,6.57,0.168,2,
+33,small,1. Threshold test,Base,0.7,0.791,0.847,0.741,255,46,89,4.86,0.125,6,
+34,small,1. Threshold test,Base,0.8,0.721,0.856,0.622,214,36,130,5.49,0.141,7,
+35,small,1. Threshold test,Base,0.9,0.462,0.871,0.314,108,16,236,5.78,0.148,8,
+36,small,Regex baseline,Regex word list (21 skills),,0.407,0.883,0.265,91,12,253,0.01,0.0002,1,
