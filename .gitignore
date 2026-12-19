@@ -18,3 +18,7 @@ __pycache__/
 
 # Tool-generated runtime files (not project code)
 .github/modernize/
+
+# Fine-tuned GLiNER checkpoints (several GB) and converted training data (recreated by training_data.py)
+models/
+gliner_data/
