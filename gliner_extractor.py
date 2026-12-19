@@ -1,8 +1,5 @@
 from gliner import GLiNER
-
-model = GLiNER.from_pretrained(
-    "gliner-community/gliner_large-v2.5"
-)
+from functools import cache
 
 LABELS = [
     "programming language",
@@ -26,8 +23,6 @@ ADDITIONAL_LABELS = [
     "cybersecurity technique",
     "technical concept"
 ]
-
-
 
 EXPERIMENTAL_LABELS1 = LABELS + ["job title"]
 
@@ -65,12 +60,25 @@ def preprocess_text(text):
 
     return " ".join(text.split())
 
+@cache
+def get_default_model():
+    """Returns the default model for extrating the skills and add the cache to ensure that it calls the loaded model again"""
+    return GLiNER.from_pretrained("gliner-community/gliner_large-v2.5")
 
-def extract_skills_gliner(description, threshold=0.6, labels = None):
+
+def extract_skills_gliner(description, threshold=0.6, labels = None, model_override = None):
     """Extract technical skills using GLiNER."""
+
+    # the model being use for the extraction
+    active_model = None
 
     if labels is None:
         labels = LABELS
+
+    if model_override is not None:
+        active_model = model_override
+    else:
+        active_model = get_default_model()
 
     # 1. Preprocess the description
     preprocess_description = preprocess_text(description)
@@ -80,7 +88,7 @@ def extract_skills_gliner(description, threshold=0.6, labels = None):
         return []
 
     # 3. Perform inference using model.predict_entities()
-    entities = model.predict_entities(preprocess_description, labels, threshold=threshold)
+    entities = active_model.predict_entities(preprocess_description, labels, threshold=threshold)
 
     # 4. Create an empty list for detected skills
     detected_skills = []
