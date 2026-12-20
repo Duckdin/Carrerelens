@@ -1,0 +1,1147 @@
+[
+    {
+        "id": 5,
+        "description": "We are looking for a Data Analyst to join our growing team in Melbourne. In this role, you will write complex SQL queries to pull information from our systems, then use Python with Pandas and NumPy to clean and explore large datasets. You will build interactive dashboards in Power BI and Tableau to present insights to stakeholders, and prepare ad hoc reports in Microsoft Excel. A solid understanding of statistics, data visualisation and A/B testing is essential. Familiarity with Snowflake would be highly regarded.",
+        "expected_skills": [
+            "SQL",
+            "Python",
+            "Pandas",
+            "NumPy",
+            "Power BI",
+            "Tableau",
+            "Microsoft Excel",
+            "statistics",
+            "data visualisation",
+            "A/B testing",
+            "Snowflake"
+        ],
+        "predicted_skills": [
+            "SQL",
+            "Python",
+            "Pandas",
+            "NumPy",
+            "clean and explore large datasets",
+            "Power BI",
+            "Tableau",
+            "present insights to stakeholders",
+            "prepare ad hoc reports",
+            "Microsoft Excel",
+            "statistics",
+            "data visualisation",
+            "A/B testing",
+            "Snowflake"
+        ],
+        "false_positives": [
+            "clean and explore large datasets",
+            "prepare ad hoc reports",
+            "present insights to stakeholders"
+        ],
+        "false_negatives": []
+    },
+    {
+        "id": 6,
+        "description": "You will join our product team to design, train and deploy machine learning models that personalise what customers see. You should have strong programming ability in Python and hands-on experience with PyTorch, TensorFlow and scikit-learn. The role involves applying deep learning and natural language processing techniques to millions of customer reviews, as well as performing feature engineering. You will package models using Docker, orchestrate them with Kubernetes and track experiments with MLflow. Previous experience with AWS SageMaker is a strong advantage.",
+        "expected_skills": [
+            "machine learning",
+            "Python",
+            "PyTorch",
+            "TensorFlow",
+            "scikit-learn",
+            "deep learning",
+            "natural language processing",
+            "feature engineering",
+            "Docker",
+            "Kubernetes",
+            "MLflow",
+            "AWS SageMaker"
+        ],
+        "predicted_skills": [
+            "design, train and deploy machine learning models",
+            "Python",
+            "PyTorch",
+            "TensorFlow",
+            "scikit-learn",
+            "Docker",
+            "Kubernetes",
+            "MLflow",
+            "AWS SageMaker"
+        ],
+        "false_positives": [
+            "design, train and deploy machine learning models"
+        ],
+        "false_negatives": [
+            "deep learning",
+            "feature engineering",
+            "machine learning",
+            "natural language processing"
+        ]
+    },
+    {
+        "id": 7,
+        "description": "We are seeking a Backend Developer to help rebuild the services behind our online payments platform. You will develop high performance applications in Java using Spring Boot, design REST APIs and work with both PostgreSQL and MongoDB databases. Our systems follow a microservices architecture, with messages passed between services through Apache Kafka and frequently accessed data cached in Redis. You will write tests with JUnit, manage your code in Git and improve our CI/CD pipelines in Jenkins. Experience with Kotlin is a nice bonus.",
+        "expected_skills": [
+            "Java",
+            "Spring Boot",
+            "REST APIs",
+            "PostgreSQL",
+            "MongoDB",
+            "microservices",
+            "Apache Kafka",
+            "Redis",
+            "JUnit",
+            "Git",
+            "CI/CD",
+            "Jenkins",
+            "Kotlin"
+        ],
+        "predicted_skills": [
+            "develop high performance applications",
+            "Java",
+            "Spring Boot",
+            "design REST APIs",
+            "PostgreSQL",
+            "MongoDB",
+            "Apache Kafka",
+            "Redis",
+            "JUnit",
+            "manage your code",
+            "Git",
+            "improve our CI/CD pipelines",
+            "Jenkins",
+            "Kotlin"
+        ],
+        "false_positives": [
+            "design rest apis",
+            "develop high performance applications",
+            "improve our ci/cd pipelines",
+            "manage your code"
+        ],
+        "false_negatives": [
+            "ci/cd",
+            "microservices",
+            "rest apis"
+        ]
+    },
+    {
+        "id": 8,
+        "description": "Our digital agency is hiring a Frontend Developer who enjoys turning designs into polished websites. You will build responsive user interfaces with HTML, CSS and TypeScript, using React and Next.js for most client projects. Styling is handled with Tailwind CSS and Sass, while application state is managed through Redux. You will collaborate closely with designers in Figma, connect pages to GraphQL endpoints and write end-to-end tests with Cypress. An eye for web accessibility and performance optimisation will help you stand out.",
+        "expected_skills": [
+            "HTML",
+            "CSS",
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Tailwind CSS",
+            "Sass",
+            "Redux",
+            "Figma",
+            "GraphQL",
+            "Cypress",
+            "web accessibility",
+            "performance optimisation"
+        ],
+        "predicted_skills": [
+            "turning designs into polished websites",
+            "HTML",
+            "CSS",
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Tailwind CSS",
+            "Sass",
+            "Redux",
+            "collaborate closely with designers",
+            "GraphQL",
+            "write end-to-end tests",
+            "Cypress",
+            "web accessibility"
+        ],
+        "false_positives": [
+            "collaborate closely with designers",
+            "turning designs into polished websites",
+            "write end-to-end tests"
+        ],
+        "false_negatives": [
+            "figma",
+            "performance optimisation"
+        ]
+    },
+    {
+        "id": 9,
+        "description": "We need an engineer to improve the reliability and speed of our software releases. Day to day, you will manage environments on Microsoft Azure using Terraform, automate server configuration with Ansible and maintain our Linux machines. You will containerise applications with Docker, run them on Kubernetes clusters and ship changes through GitHub Actions. Monitoring and alerting are done with Prometheus and Grafana, and you will take part in a shared on-call roster. Strong Bash and PowerShell scripting skills are required.",
+        "expected_skills": [
+            "Microsoft Azure",
+            "Terraform",
+            "Ansible",
+            "Linux",
+            "Docker",
+            "Kubernetes",
+            "GitHub Actions",
+            "Prometheus",
+            "Grafana",
+            "Bash",
+            "PowerShell"
+        ],
+        "predicted_skills": [
+            "Terraform",
+            "automate server configuration",
+            "Ansible",
+            "maintain our Linux machines",
+            "Docker",
+            "Kubernetes",
+            "Prometheus",
+            "Grafana",
+            "Bash",
+            "PowerShell"
+        ],
+        "false_positives": [
+            "automate server configuration",
+            "maintain our linux machines"
+        ],
+        "false_negatives": [
+            "github actions",
+            "linux",
+            "microsoft azure"
+        ]
+    },
+    {
+        "id": 10,
+        "description": "Join our data platform team as we move away from legacy systems. You will design and maintain ETL pipelines that process billions of records each month using Apache Spark and Scala, scheduling workflows with Apache Airflow. Strong SQL and data modelling skills are essential, along with experience in data warehousing on Google BigQuery. You will also use Python to build internal tooling, manage transformations with dbt and store raw files in Amazon S3. Exposure to Databricks is desirable but not mandatory.",
+        "expected_skills": [
+            "ETL",
+            "Apache Spark",
+            "Scala",
+            "Apache Airflow",
+            "SQL",
+            "data modelling",
+            "data warehousing",
+            "Google BigQuery",
+            "Python",
+            "dbt",
+            "Amazon S3",
+            "Databricks"
+        ],
+        "predicted_skills": [
+            "design and maintain ETL pipelines",
+            "Apache Spark",
+            "Scala",
+            "scheduling workflows",
+            "Apache Airflow",
+            "SQL",
+            "data modelling",
+            "Google BigQuery",
+            "Python",
+            "manage transformations with dbt",
+            "Amazon S3",
+            "Databricks"
+        ],
+        "false_positives": [
+            "design and maintain etl pipelines",
+            "manage transformations with dbt",
+            "scheduling workflows"
+        ],
+        "false_negatives": [
+            "data warehousing",
+            "dbt",
+            "etl"
+        ]
+    },
+    {
+        "id": 11,
+        "description": "Our security operations centre is looking for an analyst to protect the organisation against evolving threats. You will monitor events in Splunk, inspect suspicious traffic with Wireshark and carry out vulnerability assessments using Nessus. The successful applicant will understand network security, incident response and penetration testing, and will be comfortable configuring firewalls across Linux and Windows Server. The ability to write Python scripts that automate repetitive checks is highly valued. Knowledge of the ISO 27001 standard is also an advantage.",
+        "expected_skills": [
+            "Splunk",
+            "Wireshark",
+            "vulnerability assessments",
+            "Nessus",
+            "network security",
+            "incident response",
+            "penetration testing",
+            "firewalls",
+            "Linux",
+            "Windows Server",
+            "Python",
+            "ISO 27001"
+        ],
+        "predicted_skills": [
+            "Splunk",
+            "inspect suspicious traffic",
+            "Wireshark",
+            "Nessus",
+            "Linux",
+            "Windows Server",
+            "Python",
+            "automate repetitive checks",
+            "ISO 27001"
+        ],
+        "false_positives": [
+            "automate repetitive checks",
+            "inspect suspicious traffic"
+        ],
+        "false_negatives": [
+            "firewalls",
+            "incident response",
+            "network security",
+            "penetration testing",
+            "vulnerability assessments"
+        ]
+    },
+    {
+        "id": 12,
+        "description": "We are a health technology startup searching for a Mobile App Developer to shape the next version of our fitness app. You will create native iOS features in Swift and Android features in Kotlin, while helping maintain a shared module written in Flutter and Dart. The app relies on Firebase behind the scenes and communicates with our servers through REST APIs. You should be confident using Xcode and Android Studio, managing versions with Git and publishing releases to the app stores. Experience with unit testing is expected.",
+        "expected_skills": [
+            "iOS",
+            "Swift",
+            "Android",
+            "Kotlin",
+            "Flutter",
+            "Dart",
+            "Firebase",
+            "REST APIs",
+            "Xcode",
+            "Android Studio",
+            "Git",
+            "unit testing"
+        ],
+        "predicted_skills": [
+            "iOS",
+            "Swift",
+            "Android",
+            "Kotlin",
+            "Flutter",
+            "Dart",
+            "Firebase",
+            "Xcode",
+            "Android Studio",
+            "Git",
+            "publishing releases to the app stores",
+            "unit testing"
+        ],
+        "false_positives": [
+            "publishing releases to the app stores"
+        ],
+        "false_negatives": [
+            "rest apis"
+        ]
+    },
+    {
+        "id": 13,
+        "description": "As a Full Stack Developer, you will take features from an initial idea all the way to production. On the client side you will work with Vue.js, JavaScript and HTML, and on the server side you will build services with Node.js and Express. Data is stored in MySQL, and the whole platform is hosted on AWS using Lambda and EC2. We follow Agile practices with two week sprints and track our work in Jira. Applicants should be comfortable writing automated tests with Jest and using Docker for local development.",
+        "expected_skills": [
+            "Vue.js",
+            "JavaScript",
+            "HTML",
+            "Node.js",
+            "Express",
+            "MySQL",
+            "AWS",
+            "Lambda",
+            "EC2",
+            "Agile",
+            "Jira",
+            "Jest",
+            "Docker"
+        ],
+        "predicted_skills": [
+            "Vue.js",
+            "JavaScript",
+            "HTML",
+            "Node.js",
+            "Express",
+            "MySQL",
+            "Lambda",
+            "EC2",
+            "Agile",
+            "Jira",
+            "writing automated tests",
+            "Jest",
+            "Docker"
+        ],
+        "false_positives": [
+            "writing automated tests"
+        ],
+        "false_negatives": [
+            "aws"
+        ]
+    },
+    {
+        "id": 14,
+        "description": "A well established insurance company is expanding its software team and needs a developer with a strong Microsoft background. You will maintain and extend internal applications written in C# on the .NET platform, build web interfaces with ASP.NET Core and Angular, and tune slow queries in SQL Server. Deployments are managed through Azure DevOps, so previous exposure to that tool is helpful. You will also apply object-oriented programming principles and help migrate older components written in C++.",
+        "expected_skills": [
+            "C#",
+            ".NET",
+            "ASP.NET Core",
+            "Angular",
+            "SQL Server",
+            "Azure DevOps",
+            "object-oriented programming",
+            "C++"
+        ],
+        "predicted_skills": [
+            "C#",
+            ".NET",
+            "build web interfaces",
+            "ASP.NET Core",
+            "Angular",
+            "tune slow queries",
+            "SQL Server",
+            "Azure DevOps",
+            "object-oriented programming",
+            "C++"
+        ],
+        "false_positives": [
+            "build web interfaces",
+            "tune slow queries"
+        ],
+        "false_negatives": []
+    },
+    {
+        "id": 15,
+        "description": "Our research group is recruiting a Data Scientist to help answer difficult questions about customer behaviour. You will apply statistical modelling, regression analysis and time series forecasting to large datasets, mainly using R and Python in Jupyter Notebook. Experience with hypothesis testing and experimental design is essential, as is the ability to present results with Matplotlib and Seaborn. Some projects involve computer vision with OpenCV or building tools on top of large language models. All code is shared through Git.",
+        "expected_skills": [
+            "statistical modelling",
+            "regression analysis",
+            "time series forecasting",
+            "R",
+            "Python",
+            "Jupyter Notebook",
+            "hypothesis testing",
+            "experimental design",
+            "Matplotlib",
+            "Seaborn",
+            "computer vision",
+            "OpenCV",
+            "large language models",
+            "Git"
+        ],
+        "predicted_skills": [
+            "statistical modelling",
+            "regression analysis",
+            "time series forecasting",
+            "R",
+            "Python",
+            "Jupyter Notebook",
+            "hypothesis testing",
+            "experimental design",
+            "Matplotlib",
+            "Seaborn",
+            "computer vision",
+            "OpenCV",
+            "building tools on top of large language models",
+            "Git"
+        ],
+        "false_positives": [
+            "building tools on top of large language models"
+        ],
+        "false_negatives": [
+            "large language models"
+        ]
+    },
+    {
+        "id": 16,
+        "description": "This graduate program is ideal for recent university leavers who want broad exposure to technology. No commercial experience is needed, although you should have completed projects using at least one language such as Java, Python or C++. Over twelve months you will rotate through several teams, learning about SQL, cloud computing and Agile delivery. A dedicated mentor will support you along the way. We value curiosity, clear communication, teamwork and a positive attitude far more than a perfect academic record.",
+        "expected_skills": [
+            "Java",
+            "Python",
+            "C++",
+            "SQL",
+            "cloud computing",
+            "Agile"
+        ],
+        "predicted_skills": [
+            "Java",
+            "Python",
+            "C++",
+            "SQL",
+            "cloud computing",
+            "Agile",
+            "clear communication",
+            "teamwork",
+            "positive attitude"
+        ],
+        "false_positives": [
+            "clear communication",
+            "positive attitude",
+            "teamwork"
+        ],
+        "false_negatives": []
+    },
+    {
+        "id": 17,
+        "description": "We are looking for a Quality Assurance Engineer to make sure every release meets a high standard. You will check new features through manual testing and build automated suites using Selenium and Playwright with TypeScript. API testing is carried out in Postman, performance testing is run with JMeter and defects are logged in Jira. You will run these suites inside our GitLab CI pipelines and work alongside developers to reproduce bugs. A basic understanding of SQL for validating records is required.",
+        "expected_skills": [
+            "manual testing",
+            "Selenium",
+            "Playwright",
+            "TypeScript",
+            "API testing",
+            "Postman",
+            "performance testing",
+            "JMeter",
+            "Jira",
+            "GitLab CI",
+            "SQL"
+        ],
+        "predicted_skills": [
+            "Selenium",
+            "Playwright",
+            "TypeScript",
+            "Postman",
+            "performance testing",
+            "JMeter",
+            "Jira",
+            "work alongside developers",
+            "reproduce bugs",
+            "SQL"
+        ],
+        "false_positives": [
+            "reproduce bugs",
+            "work alongside developers"
+        ],
+        "false_negatives": [
+            "api testing",
+            "gitlab ci",
+            "manual testing"
+        ]
+    },
+    {
+        "id": 20,
+        "description": "We are hiring a Cloud Solutions Architect to guide customers through their migration from on premises servers to the public cloud. You will design secure, highly available architectures on AWS using services such as EC2, S3, RDS and Lambda, and describe them as code with Terraform and CloudFormation. Workloads are packaged with Docker and scheduled on Kubernetes, with deployments automated through Jenkins pipelines. You will write Python scripts to automate routine tasks, administer Linux servers and advise teams on cost optimisation. Previous experience with Azure is desirable, and you should be able to explain technical trade-offs to non-technical audiences.",
+        "expected_skills": [
+            "AWS",
+            "EC2",
+            "S3",
+            "RDS",
+            "Lambda",
+            "Terraform",
+            "CloudFormation",
+            "Docker",
+            "Kubernetes",
+            "Jenkins",
+            "Python",
+            "Linux",
+            "cost optimisation",
+            "Azure"
+        ],
+        "predicted_skills": [
+            "EC2",
+            "S3",
+            "RDS",
+            "Lambda",
+            "Terraform",
+            "CloudFormation",
+            "Docker",
+            "Kubernetes",
+            "Jenkins",
+            "Python",
+            "automate routine tasks",
+            "administer Linux servers",
+            "advise teams on cost optimisation",
+            "explain technical trade-offs to non-technical audiences"
+        ],
+        "false_positives": [
+            "administer linux servers",
+            "advise teams on cost optimisation",
+            "automate routine tasks",
+            "explain technical trade-offs to non-technical audiences"
+        ],
+        "false_negatives": [
+            "aws",
+            "azure",
+            "cost optimisation",
+            "linux"
+        ]
+    },
+    {
+        "id": 21,
+        "description": "Our product team is building assistants that help customers search thousands of internal documents, and we need an engineer to bring them to life. You will build applications on top of large language models using Python, LangChain and FastAPI, and refine their behaviour through careful prompt engineering. Retrieval is handled by a vector database such as Pinecone, so you will understand embeddings and semantic search. You will containerise services with Docker, deploy them on Azure and keep all work in Git. A habit of testing your work carefully is important.",
+        "expected_skills": [
+            "large language models",
+            "Python",
+            "LangChain",
+            "FastAPI",
+            "prompt engineering",
+            "vector database",
+            "Pinecone",
+            "embeddings",
+            "semantic search",
+            "Docker",
+            "Azure",
+            "Git"
+        ],
+        "predicted_skills": [
+            "Python",
+            "LangChain",
+            "FastAPI",
+            "refine their behaviour through careful prompt engineering",
+            "Pinecone",
+            "embeddings",
+            "Docker",
+            "Git"
+        ],
+        "false_positives": [
+            "refine their behaviour through careful prompt engineering"
+        ],
+        "false_negatives": [
+            "azure",
+            "large language models",
+            "prompt engineering",
+            "semantic search",
+            "vector database"
+        ]
+    },
+    {
+        "id": 22,
+        "description": "A large retailer is looking for a Business Intelligence Developer to turn raw sales figures into reports that managers actually use. You will build and refresh data models in Power BI, write DAX measures and tune queries in SQL Server. Nightly data loads are built with SSIS, and you will help redesign our star schema as part of a wider data modelling project. Day to day you will also use Microsoft Excel to check numbers and present quick findings. Experience with Azure Data Factory would be a strong advantage.",
+        "expected_skills": [
+            "Power BI",
+            "DAX",
+            "SQL Server",
+            "SSIS",
+            "star schema",
+            "data modelling",
+            "Microsoft Excel",
+            "Azure Data Factory"
+        ],
+        "predicted_skills": [
+            "build and refresh data models",
+            "Power BI",
+            "DAX",
+            "tune queries",
+            "SQL Server",
+            "SSIS",
+            "star schema",
+            "Microsoft Excel",
+            "present quick findings",
+            "Azure Data Factory"
+        ],
+        "false_positives": [
+            "build and refresh data models",
+            "present quick findings",
+            "tune queries"
+        ],
+        "false_negatives": [
+            "data modelling"
+        ]
+    },
+    {
+        "id": 23,
+        "description": "Our hardware team is searching for a Firmware Engineer to write the software that runs inside our smart home sensors. You will develop low level code in C and C++, and occasionally in Rust, for small embedded devices running FreeRTOS. The role involves working with communication protocols such as I2C, SPI and UART, and testing boards on the bench. Build and test automation is written in Python, code is managed in Git and development happens mostly on Linux. Familiarity with Bluetooth Low Energy is highly regarded.",
+        "expected_skills": [
+            "C",
+            "C++",
+            "Rust",
+            "FreeRTOS",
+            "I2C",
+            "SPI",
+            "UART",
+            "Python",
+            "Git",
+            "Linux",
+            "Bluetooth Low Energy"
+        ],
+        "predicted_skills": [
+            "develop low level code",
+            "C",
+            "C++",
+            "Rust",
+            "FreeRTOS",
+            "I2C",
+            "SPI",
+            "UART",
+            "testing boards on the bench",
+            "Python",
+            "Git",
+            "Linux",
+            "Bluetooth Low Energy"
+        ],
+        "false_positives": [
+            "develop low level code",
+            "testing boards on the bench"
+        ],
+        "false_negatives": []
+    },
+    {
+        "id": 25,
+        "description": "Our wildlife park is hiring a Zoo Keeper to join the animal care team. Your days will begin with preparing food and cleaning enclosures for our red pandas, a reticulated python and a busy flock of swifts. You will record feeding notes, help run educational talks for school groups and spot any early signs of illness. A spark of enthusiasm for conservation and the ability to work outdoors in all weather are essential. Previous volunteer experience at a park or farm is welcome.",
+        "expected_skills": [],
+        "predicted_skills": [
+            "preparing food and cleaning enclosures for our red pandas",
+            "spot any early signs of illness"
+        ],
+        "false_positives": [
+            "preparing food and cleaning enclosures for our red pandas",
+            "spot any early signs of illness"
+        ],
+        "false_negatives": []
+    },
+    {
+        "id": 26,
+        "description": "Our engineering team is offering a twelve week summer internship for students who are passionate about building real products. You will pair with an experienced mentor to ship features in a codebase written in Java and Spring Boot, with a web interface built in React and TypeScript. You will write tests with JUnit and Jest, track work in Jira and collaborate through Git and GitHub. Interns also get to see how releases are deployed using Docker and AWS. We are looking for strong problem solving ability and a genuine desire to learn, rather than previous industry experience.",
+        "expected_skills": [
+            "Java",
+            "Spring Boot",
+            "React",
+            "TypeScript",
+            "JUnit",
+            "Jest",
+            "Jira",
+            "Git",
+            "GitHub",
+            "Docker",
+            "AWS"
+        ],
+        "predicted_skills": [
+            "Java",
+            "Spring Boot",
+            "React",
+            "TypeScript",
+            "JUnit",
+            "Jest",
+            "Jira",
+            "Git",
+            "GitHub",
+            "Docker",
+            "AWS",
+            "problem solving ability"
+        ],
+        "false_positives": [
+            "problem solving ability"
+        ],
+        "false_negatives": []
+    },
+    {
+        "id": 27,
+        "description": "We are recruiting a Data Science Intern to support our customer insights team for six months. You will explore and clean datasets using Python, Pandas and NumPy, and build simple models with scikit-learn. Findings are shared through charts made with Matplotlib and notebooks written in Jupyter Notebook, so you will practise explaining results clearly. You will query our database with SQL and learn how statistics and hypothesis testing are used to back up business decisions. Current enrolment in a relevant university degree is required.",
+        "expected_skills": [
+            "Python",
+            "Pandas",
+            "NumPy",
+            "scikit-learn",
+            "Matplotlib",
+            "Jupyter Notebook",
+            "SQL",
+            "statistics",
+            "hypothesis testing"
+        ],
+        "predicted_skills": [
+            "Python",
+            "Pandas",
+            "NumPy",
+            "build simple models",
+            "scikit-learn",
+            "Matplotlib",
+            "Jupyter Notebook",
+            "explaining results clearly",
+            "SQL",
+            "statistics",
+            "hypothesis testing"
+        ],
+        "false_positives": [
+            "build simple models",
+            "explaining results clearly"
+        ],
+        "false_negatives": []
+    },
+    {
+        "id": 28,
+        "description": "Join our applied AI group as an AI Engineer and help turn research prototypes into reliable products. You will adapt and evaluate large language models, build retrieval augmented generation pipelines and expose them through services written in Python and FastAPI. Experience with PyTorch and Hugging Face Transformers is essential, and knowledge of vector databases such as Weaviate is a plus. Models are served from Kubernetes clusters on Google Cloud Platform, and training runs are tracked with Weights & Biases. You will also help set up training jobs that make use of CUDA.",
+        "expected_skills": [
+            "large language models",
+            "retrieval augmented generation",
+            "Python",
+            "FastAPI",
+            "PyTorch",
+            "Hugging Face Transformers",
+            "vector databases",
+            "Weaviate",
+            "Kubernetes",
+            "Google Cloud Platform",
+            "Weights & Biases",
+            "CUDA"
+        ],
+        "predicted_skills": [
+            "adapt and evaluate large language models",
+            "Python",
+            "FastAPI",
+            "PyTorch",
+            "Hugging Face Transformers",
+            "vector databases",
+            "Weaviate",
+            "Kubernetes",
+            "Weights & Biases",
+            "CUDA"
+        ],
+        "false_positives": [
+            "adapt and evaluate large language models"
+        ],
+        "false_negatives": [
+            "google cloud platform",
+            "large language models",
+            "retrieval augmented generation"
+        ]
+    },
+    {
+        "id": 29,
+        "description": "Our robotics company needs a Computer Vision Engineer to improve how our warehouse robots see the world. You will train and optimise models for object detection using PyTorch and OpenCV, and convert them to ONNX for fast results on small embedded hardware. Strong Python skills are required, together with solid knowledge of convolutional neural networks and data augmentation. You will version datasets and experiments with DVC, automate training in GitHub Actions and containerise everything with Docker. A background in linear algebra and probability will help you succeed.",
+        "expected_skills": [
+            "Computer Vision",
+            "object detection",
+            "PyTorch",
+            "OpenCV",
+            "ONNX",
+            "Python",
+            "convolutional neural networks",
+            "data augmentation",
+            "DVC",
+            "GitHub Actions",
+            "Docker",
+            "linear algebra",
+            "probability"
+        ],
+        "predicted_skills": [
+            "Computer Vision",
+            "PyTorch",
+            "OpenCV",
+            "ONNX",
+            "Python",
+            "convolutional neural networks",
+            "data augmentation",
+            "DVC",
+            "GitHub Actions",
+            "Docker",
+            "linear algebra",
+            "probability"
+        ],
+        "false_positives": [],
+        "false_negatives": [
+            "object detection"
+        ]
+    },
+    {
+        "id": 30,
+        "description": "We are growing our platform group and need an engineer who enjoys making machine learning systems dependable in production. You will build training and deployment pipelines with Kubeflow and Apache Airflow, manage features in Feast and serve models through TensorFlow Serving. Everything runs on Amazon Web Services, provisioned using Terraform and monitored with Prometheus and Grafana. You will write most of your code in Python, with occasional Go for performance critical services, and store results in PostgreSQL. Experience detecting model drift is valued.",
+        "expected_skills": [
+            "machine learning",
+            "Kubeflow",
+            "Apache Airflow",
+            "Feast",
+            "TensorFlow Serving",
+            "Amazon Web Services",
+            "Terraform",
+            "Prometheus",
+            "Grafana",
+            "Python",
+            "Go",
+            "PostgreSQL",
+            "model drift"
+        ],
+        "predicted_skills": [
+            "Kubeflow",
+            "Apache Airflow",
+            "Feast",
+            "serve models",
+            "TensorFlow",
+            "Terraform",
+            "Prometheus",
+            "Grafana",
+            "Python",
+            "Go",
+            "PostgreSQL",
+            "detecting model drift"
+        ],
+        "false_positives": [
+            "detecting model drift",
+            "serve models",
+            "tensorflow"
+        ],
+        "false_negatives": [
+            "amazon web services",
+            "machine learning",
+            "model drift",
+            "tensorflow serving"
+        ]
+    },
+    {
+        "id": 31,
+        "description": "The security team is offering a cybersecurity internship for students who want hands-on experience in a busy security operations centre. You will triage alerts in Splunk and Microsoft Sentinel, learn how malware analysis and threat hunting work, and help document playbooks for incident response. Under supervision you will scan systems with Nmap and Nessus, and write small Python and Bash scripts to speed up repetitive investigation tasks. Basic knowledge of TCP/IP, Linux and the OWASP Top 10 is expected. Security certifications such as CompTIA Security+ are welcome but not required.",
+        "expected_skills": [
+            "Splunk",
+            "Microsoft Sentinel",
+            "malware analysis",
+            "threat hunting",
+            "incident response",
+            "Nmap",
+            "Nessus",
+            "Python",
+            "Bash",
+            "TCP/IP",
+            "Linux",
+            "OWASP Top 10",
+            "CompTIA Security+"
+        ],
+        "predicted_skills": [
+            "Splunk",
+            "Microsoft Sentinel",
+            "Nmap",
+            "Nessus",
+            "Python",
+            "Bash",
+            "TCP/IP",
+            "Linux",
+            "OWASP Top 10"
+        ],
+        "false_positives": [],
+        "false_negatives": [
+            "comptia security+",
+            "incident response",
+            "malware analysis",
+            "threat hunting"
+        ]
+    },
+    {
+        "id": 32,
+        "description": "We are looking for a Penetration Tester to join our application security consultancy. You will assess web applications and APIs for weaknesses using Burp Suite, Metasploit and custom scripts written in Python, then explain your findings to developers in clear reports. Strong knowledge of SQL injection and cross-site scripting is essential. You will also review cloud configurations on AWS and Azure, and test mobile applications on Android. Certifications such as OSCP are highly regarded.",
+        "expected_skills": [
+            "Burp Suite",
+            "Metasploit",
+            "Python",
+            "SQL injection",
+            "cross-site scripting",
+            "AWS",
+            "Azure",
+            "Android",
+            "OSCP"
+        ],
+        "predicted_skills": [
+            "Burp Suite",
+            "Metasploit",
+            "Python",
+            "SQL injection",
+            "cross-site scripting",
+            "AWS",
+            "Azure",
+            "Android"
+        ],
+        "false_positives": [],
+        "false_negatives": [
+            "oscp"
+        ]
+    },
+    {
+        "id": 33,
+        "description": "Our product design team is hiring a UI/UX Designer to craft intuitive experiences for our mobile banking app. You will build wireframes in Figma, run usability testing sessions with real customers and map out user flows for every new feature. You will maintain our design system, work closely with developers during handover, and apply WCAG guidelines so that every screen is accessible. Familiarity with Adobe XD or Sketch is a plus, and knowing basic HTML and CSS will help you collaborate with the engineering team.",
+        "expected_skills": [
+            "wireframes",
+            "Figma",
+            "usability testing",
+            "user flows",
+            "design system",
+            "WCAG",
+            "Adobe XD",
+            "Sketch",
+            "HTML",
+            "CSS"
+        ],
+        "predicted_skills": [
+            "Figma",
+            "run usability testing sessions with real customers",
+            "map out user flows for every new feature",
+            "maintain our design system",
+            "work closely with developers",
+            "WCAG",
+            "Adobe XD",
+            "Sketch",
+            "HTML",
+            "CSS",
+            "collaborate with the engineering team"
+        ],
+        "false_positives": [
+            "collaborate with the engineering team",
+            "maintain our design system",
+            "map out user flows for every new feature",
+            "run usability testing sessions with real customers",
+            "work closely with developers"
+        ],
+        "false_negatives": [
+            "design system",
+            "usability testing",
+            "user flows",
+            "wireframes"
+        ]
+    },
+    {
+        "id": 34,
+        "description": "This internship is a great start for students interested in user experience research. You will help plan and run user interviews, create surveys in Qualtrics and analyse the responses to find patterns in customer behaviour. You will record insights in Notion, build affinity diagrams in Miro and share short summaries with designers and product managers. Basic skills in Excel, or a willingness to learn tools like SPSS, are an advantage. Strong writing skills and empathy for users matter just as much as technical ability.",
+        "expected_skills": [
+            "user interviews",
+            "Qualtrics",
+            "Notion",
+            "affinity diagrams",
+            "Miro",
+            "Excel",
+            "SPSS"
+        ],
+        "predicted_skills": [
+            "Qualtrics",
+            "analyse the responses to find patterns in customer behaviour",
+            "Notion",
+            "Miro",
+            "Excel",
+            "SPSS",
+            "writing skills",
+            "empathy for users"
+        ],
+        "false_positives": [
+            "analyse the responses to find patterns in customer behaviour",
+            "empathy for users",
+            "writing skills"
+        ],
+        "false_negatives": [
+            "affinity diagrams",
+            "user interviews"
+        ]
+    },
+    {
+        "id": 35,
+        "description": "We are an independent game studio searching for a Gameplay Programmer to bring our next title to life. You will implement mechanics and character controllers in C++ using Unreal Engine, and prototype new ideas quickly in C# with Unity. Knowledge of 3D mathematics and shaders written in HLSL is highly regarded. You will manage assets and code in Perforce, and work with artists and designers through short sprints in Agile teams. Shipped titles or a strong portfolio of game jam projects will help your application.",
+        "expected_skills": [
+            "C++",
+            "Unreal Engine",
+            "C#",
+            "Unity",
+            "3D mathematics",
+            "HLSL",
+            "Perforce",
+            "Agile"
+        ],
+        "predicted_skills": [
+            "C++",
+            "Unreal Engine",
+            "prototype new ideas",
+            "C#",
+            "Unity",
+            "3D mathematics",
+            "shaders",
+            "HLSL",
+            "manage assets and code",
+            "Perforce",
+            "work with artists and designers"
+        ],
+        "false_positives": [
+            "manage assets and code",
+            "prototype new ideas",
+            "shaders",
+            "work with artists and designers"
+        ],
+        "false_negatives": [
+            "agile"
+        ]
+    },
+    {
+        "id": 36,
+        "description": "A growing e-commerce business is looking for a Programmer to maintain and improve its online store. The platform is written in PHP using the Laravel framework, with product data held in MySQL and cached in Redis. You will add new features, fix bugs and connect payment providers through REST APIs. Front end pages use Vue.js and Bootstrap, and releases are managed with Git and deployed on Ubuntu servers running Nginx. Previous experience with WordPress or WooCommerce is a bonus, and you will receive training on any tools you have not used before.",
+        "expected_skills": [
+            "PHP",
+            "Laravel",
+            "MySQL",
+            "Redis",
+            "REST APIs",
+            "Vue.js",
+            "Bootstrap",
+            "Git",
+            "Ubuntu",
+            "Nginx",
+            "WordPress",
+            "WooCommerce"
+        ],
+        "predicted_skills": [
+            "maintain and improve its online store",
+            "PHP",
+            "Laravel",
+            "MySQL",
+            "Redis",
+            "fix bugs",
+            "connect payment providers through REST APIs",
+            "Vue.js",
+            "Bootstrap",
+            "Git",
+            "Nginx",
+            "WordPress",
+            "WooCommerce"
+        ],
+        "false_positives": [
+            "connect payment providers through rest apis",
+            "fix bugs",
+            "maintain and improve its online store"
+        ],
+        "false_negatives": [
+            "rest apis",
+            "ubuntu"
+        ]
+    },
+    {
+        "id": 37,
+        "description": "Our infrastructure team is looking for a Site Reliability Engineer to keep our streaming platform fast and available for millions of viewers. You will define service level objectives, build dashboards in Grafana and respond to alerts from Datadog, then write Go and Python tools that stop the same problems from recurring. The platform runs on Kubernetes across Google Cloud Platform, managed with Terraform and Helm. You will also take part in a fair on-call rotation. Strong knowledge of Linux is required.",
+        "expected_skills": [
+            "service level objectives",
+            "Grafana",
+            "Datadog",
+            "Go",
+            "Python",
+            "Kubernetes",
+            "Google Cloud Platform",
+            "Terraform",
+            "Helm",
+            "Linux"
+        ],
+        "predicted_skills": [
+            "define service level objectives",
+            "Grafana",
+            "Datadog",
+            "Go",
+            "Python",
+            "Kubernetes",
+            "Terraform",
+            "Helm",
+            "Linux"
+        ],
+        "false_positives": [
+            "define service level objectives"
+        ],
+        "false_negatives": [
+            "google cloud platform",
+            "service level objectives"
+        ]
+    },
+    {
+        "id": 38,
+        "description": "We are offering a data engineering internship to students who enjoy working with large amounts of data. You will help maintain ETL jobs written in Python and SQL, load files into Snowflake and keep our workflows scheduled in Apache Airflow. You will also learn dbt for transformations, use Git for your code and see how Apache Kafka streams events into our platform. This is a good opportunity to learn how data moves from source systems to reports. Basic coding experience is expected.",
+        "expected_skills": [
+            "ETL",
+            "Python",
+            "SQL",
+            "Snowflake",
+            "Apache Airflow",
+            "dbt",
+            "Git",
+            "Apache Kafka"
+        ],
+        "predicted_skills": [
+            "working with large amounts of data",
+            "Python",
+            "SQL",
+            "Snowflake",
+            "Apache Airflow",
+            "dbt",
+            "Git",
+            "Apache Kafka"
+        ],
+        "false_positives": [
+            "working with large amounts of data"
+        ],
+        "false_negatives": [
+            "etl"
+        ]
+    }
+]
