@@ -24,13 +24,13 @@ def main():
     trainer = model.train_model(
         train_dataset=train_data,
         eval_dataset=validation_data[:100],
-        output_dir="./models/gliner_100_steps",
-        max_steps=100,
+        output_dir="./models/gliner_300_steps",
+        max_steps=300,
         learning_rate=1e-5,
         per_device_train_batch_size=2,
         per_device_eval_batch_size=2,
         logging_steps=5,
-        save_steps=100
+        save_steps=300
     )
 
     # Save the trained model
