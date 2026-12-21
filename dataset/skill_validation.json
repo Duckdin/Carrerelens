@@ -571,5 +571,161 @@
         "id": 39,
         "description": "We are a recruitment agency that places software engineers, data scientists and designers with leading employers. As a Talent Partner you will build relationships with hiring managers, interview candidates over video calls and negotiate offers. You do not need to write code yourself, but curiosity about how technology teams work is important. Our offices are in Melbourne and Sydney, and you will enjoy performance bonuses, flexible hours and regular team lunches.",
         "expected_skills": []
+    },
+    {
+        "id": 40,
+        "description": "We are looking for a Database Administrator to look after the systems that store our customer and billing data. You will install, patch and tune Oracle Database and PostgreSQL instances, write PL/SQL procedures and monitor performance with Oracle Enterprise Manager. Routine tasks are automated with Bash and Python scripts, and changes are tracked in Git. You will also help move selected workloads to Amazon RDS and apply role based access control to protect sensitive records. Previous experience with MongoDB is a bonus.",
+        "expected_skills": [
+            "Oracle Database",
+            "PostgreSQL",
+            "PL/SQL",
+            "Oracle Enterprise Manager",
+            "Bash",
+            "Python",
+            "Git",
+            "Amazon RDS",
+            "role based access control",
+            "MongoDB"
+        ]
+    },
+    {
+        "id": 41,
+        "description": "Our managed services provider is hiring a Network Engineer to design and support networks for medium sized business customers. You will configure Cisco equipment, set up VLANs and site to site VPNs, and troubleshoot problems using Wireshark. Day to day you will work with BGP and OSPF, manage Palo Alto devices and document changes in ServiceNow. Scripting in Python with Ansible to automate repetitive configuration changes is highly regarded. A CCNA certification or equivalent is expected.",
+        "expected_skills": [
+            "Cisco",
+            "VLANs",
+            "VPNs",
+            "Wireshark",
+            "BGP",
+            "OSPF",
+            "Palo Alto",
+            "ServiceNow",
+            "Python",
+            "Ansible",
+            "CCNA"
+        ]
+    },
+    {
+        "id": 42,
+        "description": "A decentralised finance startup is hiring a Smart Contract Developer to build and secure the contracts behind our lending protocol. You will write contracts in Solidity, test them with Hardhat and Foundry, and connect them to a React front end using Ethers.js. Strong knowledge of the Ethereum ecosystem and gas optimisation is essential. You will also use TypeScript for tooling, Git for collaboration and Docker to run local test networks. Experience with Rust and Solana is a plus.",
+        "expected_skills": [
+            "Solidity",
+            "Hardhat",
+            "Foundry",
+            "React",
+            "Ethers.js",
+            "Ethereum",
+            "gas optimisation",
+            "TypeScript",
+            "Git",
+            "Docker",
+            "Rust",
+            "Solana"
+        ]
+    },
+    {
+        "id": 43,
+        "description": "Our internal IT team is looking for a Service Desk Technician to be the first point of contact for staff with technical problems. You will set up laptops running Windows 11 and macOS, reset accounts in Active Directory and Microsoft 365, and log every request in Jira Service Management. Occasional tasks include managing devices with Intune, writing simple PowerShell scripts and supporting video meetings on Zoom and Microsoft Teams. A patient manner and clear explanations matter, and a CompTIA A+ certification is a plus.",
+        "expected_skills": [
+            "Windows 11",
+            "macOS",
+            "Active Directory",
+            "Microsoft 365",
+            "Jira Service Management",
+            "Intune",
+            "PowerShell",
+            "Zoom",
+            "Microsoft Teams",
+            "CompTIA A+"
+        ]
+    },
+    {
+        "id": 44,
+        "description": "We are looking for a Robotics Software Engineer to work on navigation for autonomous delivery robots. You will develop real time software in C++ and Python on top of ROS 2, simulate behaviours in Gazebo and tune sensor fusion with Kalman filters. Experience with SLAM, PCL and OpenCV is highly valued. Builds and tests run in GitLab CI, and the robots run Ubuntu on NVIDIA Jetson hardware. You will work in a small team that ships updates every fortnight.",
+        "expected_skills": [
+            "C++",
+            "Python",
+            "ROS 2",
+            "Gazebo",
+            "sensor fusion",
+            "Kalman filters",
+            "SLAM",
+            "PCL",
+            "OpenCV",
+            "GitLab CI",
+            "Ubuntu",
+            "NVIDIA Jetson"
+        ]
+    },
+    {
+        "id": 45,
+        "description": "Our genomics research institute is seeking a Bioinformatics Analyst to process and interpret sequencing data. You will build analysis pipelines in Nextflow, write code in R and Python, and use tools such as BLAST, SAMtools and GATK. Results are visualised with ggplot2 and shared as reproducible reports in R Markdown. Experience working on a Linux cluster with Slurm is essential. A solid grounding in statistics is expected.",
+        "expected_skills": [
+            "Nextflow",
+            "R",
+            "Python",
+            "BLAST",
+            "SAMtools",
+            "GATK",
+            "ggplot2",
+            "R Markdown",
+            "Linux",
+            "Slurm",
+            "statistics"
+        ]
+    },
+    {
+        "id": 46,
+        "description": "We are hiring a Technical Writer to create clear documentation for our developer platform. You will write reference pages and tutorials in Markdown, manage them with Git and publish them through Docusaurus. You will also design simple diagrams in draw.io, test code samples in Python and JavaScript, and use Postman to explore our REST APIs before documenting them. Experience with OpenAPI specifications is highly regarded. Good judgement about what readers need matters more than a technical degree.",
+        "expected_skills": [
+            "Markdown",
+            "Git",
+            "Docusaurus",
+            "draw.io",
+            "Python",
+            "JavaScript",
+            "Postman",
+            "REST APIs",
+            "OpenAPI"
+        ]
+    },
+    {
+        "id": 47,
+        "description": "The platform security team is hiring an engineer to build security checks into every stage of our delivery pipeline. You will integrate SonarQube, Snyk and Trivy into pipelines run on GitLab CI, harden images built with Docker, and manage secrets in HashiCorp Vault. You will review Terraform and Kubernetes configurations for risky settings and write Python tooling for reporting. Working knowledge of OWASP guidance and threat modelling is expected.",
+        "expected_skills": [
+            "SonarQube",
+            "Snyk",
+            "Trivy",
+            "GitLab CI",
+            "Docker",
+            "HashiCorp Vault",
+            "Terraform",
+            "Kubernetes",
+            "Python",
+            "OWASP",
+            "threat modelling"
+        ]
+    },
+    {
+        "id": 48,
+        "description": "We are looking for a Mobile Engineer to help build the next version of our ride sharing app for Android. You will write modern Kotlin code with Jetpack Compose, use Coroutines and Retrofit for background work and networking, and store data locally with Room. Our architecture follows MVVM, and every change is tested with JUnit and Mockito before it is merged on GitHub. Familiarity with Firebase Crashlytics is a plus, and apps you have published will strengthen your application.",
+        "expected_skills": [
+            "Android",
+            "Kotlin",
+            "Jetpack Compose",
+            "Coroutines",
+            "Retrofit",
+            "Room",
+            "MVVM",
+            "JUnit",
+            "Mockito",
+            "GitHub",
+            "Firebase Crashlytics"
+        ]
+    },
+    {
+        "id": 49,
+        "description": "Our garden centre is hiring a Horticulture Assistant for the busy season. You will help plant ruby red tulips in spring, treat rust on the leaves of our roses and look after the sage and mint in the herb section. Customers love a swift, friendly chat about what to grow, so you will spend plenty of time on the shop floor answering questions. Early mornings and some heavy lifting are part of the job, and previous gardening experience is welcome but not essential.",
+        "expected_skills": []
     }
 ]

@@ -66,8 +66,12 @@ def get_default_model():
     return GLiNER.from_pretrained("gliner-community/gliner_large-v2.5")
 
 
-def extract_skills_gliner(description, threshold=0.6, labels = None, model_override = None):
-    """Extract technical skills using GLiNER."""
+def extract_skills_gliner(description, threshold=0.6, labels = None, model_override = None, ignore_labels = ("job title",)):
+    """
+    Extract technical skills using GLiNER.
+
+    ignore_labels : the entities that are predicted with one of these labels are thrown away (the default is the job title, for the model trained on SkillSpan use ("skill",) so only the "knowledge" entities are kept)
+    """
 
     # the model being use for the extraction
     active_model = None
@@ -96,8 +100,8 @@ def extract_skills_gliner(description, threshold=0.6, labels = None, model_overr
     # 5. Loop through the predicted entities
     for entity in entities:
 
-        # exclude any entity that is classified as job title
-        if entity["label"] == "job title":
+        # exclude any entity that is classified with one of the ignored labels (job title by default)
+        if entity["label"] in ignore_labels:
             continue
 
         # 6. Append each entity's text to the list

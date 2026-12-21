@@ -1,5 +1,41 @@
 [
     {
+        "id": 5,
+        "description": "We are looking for a Data Analyst to join our growing team in Melbourne. In this role, you will write complex SQL queries to pull information from our systems, then use Python with Pandas and NumPy to clean and explore large datasets. You will build interactive dashboards in Power BI and Tableau to present insights to stakeholders, and prepare ad hoc reports in Microsoft Excel. A solid understanding of statistics, data visualisation and A/B testing is essential. Familiarity with Snowflake would be highly regarded.",
+        "expected_skills": [
+            "SQL",
+            "Python",
+            "Pandas",
+            "NumPy",
+            "Power BI",
+            "Tableau",
+            "Microsoft Excel",
+            "statistics",
+            "data visualisation",
+            "A/B testing",
+            "Snowflake"
+        ],
+        "predicted_skills": [
+            "SQL",
+            "Python",
+            "Pandas",
+            "NumPy",
+            "interactive dashboards",
+            "Power BI",
+            "Tableau",
+            "Microsoft Excel",
+            "statistics",
+            "data visualisation",
+            "Snowflake"
+        ],
+        "false_positives": [
+            "interactive dashboards"
+        ],
+        "false_negatives": [
+            "a/b testing"
+        ]
+    },
+    {
         "id": 6,
         "description": "You will join our product team to design, train and deploy machine learning models that personalise what customers see. You should have strong programming ability in Python and hands-on experience with PyTorch, TensorFlow and scikit-learn. The role involves applying deep learning and natural language processing techniques to millions of customer reviews, as well as performing feature engineering. You will package models using Docker, orchestrate them with Kubernetes and track experiments with MLflow. Previous experience with AWS SageMaker is a strong advantage.",
         "expected_skills": [
@@ -22,6 +58,7 @@
             "TensorFlow",
             "scikit-learn",
             "deep learning",
+            "natural language processing",
             "Docker",
             "Kubernetes",
             "MLflow",
@@ -30,8 +67,7 @@
         "false_positives": [],
         "false_negatives": [
             "feature engineering",
-            "machine learning",
-            "natural language processing"
+            "machine learning"
         ]
     },
     {
@@ -53,10 +89,8 @@
             "Kotlin"
         ],
         "predicted_skills": [
-            "Backend Developer",
             "Java",
             "Spring Boot",
-            "design REST APIs",
             "PostgreSQL",
             "MongoDB",
             "Apache Kafka",
@@ -66,10 +100,7 @@
             "Jenkins",
             "Kotlin"
         ],
-        "false_positives": [
-            "backend developer",
-            "design rest apis"
-        ],
+        "false_positives": [],
         "false_negatives": [
             "ci/cd",
             "microservices",
@@ -102,12 +133,15 @@
             "Next.js",
             "Tailwind CSS",
             "Sass",
+            "application state",
             "Redux",
             "GraphQL",
             "Cypress",
             "web accessibility"
         ],
-        "false_positives": [],
+        "false_positives": [
+            "application state"
+        ],
         "false_negatives": [
             "figma",
             "performance optimisation"
@@ -132,16 +166,19 @@
         "predicted_skills": [
             "Terraform",
             "Ansible",
+            "containerise",
             "Docker",
             "Kubernetes",
+            "GitHub Actions",
             "Prometheus",
             "Grafana",
             "Bash",
             "PowerShell"
         ],
-        "false_positives": [],
+        "false_positives": [
+            "containerise"
+        ],
         "false_negatives": [
-            "github actions",
             "linux",
             "microsoft azure"
         ]
@@ -172,11 +209,14 @@
             "data warehousing",
             "Google BigQuery",
             "Python",
+            "internal tooling",
             "dbt",
             "Amazon S3",
             "Databricks"
         ],
-        "false_positives": [],
+        "false_positives": [
+            "internal tooling"
+        ],
         "false_negatives": [
             "etl"
         ]
@@ -202,6 +242,10 @@
             "Splunk",
             "Wireshark",
             "Nessus",
+            "network security",
+            "incident response",
+            "penetration testing",
+            "firewalls",
             "Linux",
             "Windows Server",
             "Python",
@@ -209,110 +253,7 @@
         ],
         "false_positives": [],
         "false_negatives": [
-            "firewalls",
-            "incident response",
-            "network security",
-            "penetration testing",
             "vulnerability assessments"
-        ]
-    },
-    {
-        "id": 12,
-        "description": "We are a health technology startup searching for a Mobile App Developer to shape the next version of our fitness app. You will create native iOS features in Swift and Android features in Kotlin, while helping maintain a shared module written in Flutter and Dart. The app relies on Firebase behind the scenes and communicates with our servers through REST APIs. You should be confident using Xcode and Android Studio, managing versions with Git and publishing releases to the app stores. Experience with unit testing is expected.",
-        "expected_skills": [
-            "iOS",
-            "Swift",
-            "Android",
-            "Kotlin",
-            "Flutter",
-            "Dart",
-            "Firebase",
-            "REST APIs",
-            "Xcode",
-            "Android Studio",
-            "Git",
-            "unit testing"
-        ],
-        "predicted_skills": [
-            "Swift",
-            "Android",
-            "Kotlin",
-            "Flutter",
-            "Dart",
-            "Firebase",
-            "Xcode",
-            "Android Studio",
-            "Git",
-            "unit testing"
-        ],
-        "false_positives": [],
-        "false_negatives": [
-            "ios",
-            "rest apis"
-        ]
-    },
-    {
-        "id": 13,
-        "description": "As a Full Stack Developer, you will take features from an initial idea all the way to production. On the client side you will work with Vue.js, JavaScript and HTML, and on the server side you will build services with Node.js and Express. Data is stored in MySQL, and the whole platform is hosted on AWS using Lambda and EC2. We follow Agile practices with two week sprints and track our work in Jira. Applicants should be comfortable writing automated tests with Jest and using Docker for local development.",
-        "expected_skills": [
-            "Vue.js",
-            "JavaScript",
-            "HTML",
-            "Node.js",
-            "Express",
-            "MySQL",
-            "AWS",
-            "Lambda",
-            "EC2",
-            "Agile",
-            "Jira",
-            "Jest",
-            "Docker"
-        ],
-        "predicted_skills": [
-            "Vue.js",
-            "JavaScript",
-            "HTML",
-            "Node.js",
-            "Express",
-            "MySQL",
-            "Lambda",
-            "EC2",
-            "Agile",
-            "Jira",
-            "Jest",
-            "Docker"
-        ],
-        "false_positives": [],
-        "false_negatives": [
-            "aws"
-        ]
-    },
-    {
-        "id": 14,
-        "description": "A well established insurance company is expanding its software team and needs a developer with a strong Microsoft background. You will maintain and extend internal applications written in C# on the .NET platform, build web interfaces with ASP.NET Core and Angular, and tune slow queries in SQL Server. Deployments are managed through Azure DevOps, so previous exposure to that tool is helpful. You will also apply object-oriented programming principles and help migrate older components written in C++.",
-        "expected_skills": [
-            "C#",
-            ".NET",
-            "ASP.NET Core",
-            "Angular",
-            "SQL Server",
-            "Azure DevOps",
-            "object-oriented programming",
-            "C++"
-        ],
-        "predicted_skills": [
-            "C#",
-            "ASP.NET Core",
-            "Angular",
-            "SQL Server",
-            "Azure DevOps",
-            "object-oriented programming",
-            "C++"
-        ],
-        "false_positives": [],
-        "false_negatives": [
-            ".net"
         ]
     },
     {
@@ -355,33 +296,6 @@
         ]
     },
     {
-        "id": 16,
-        "description": "This graduate program is ideal for recent university leavers who want broad exposure to technology. No commercial experience is needed, although you should have completed projects using at least one language such as Java, Python or C++. Over twelve months you will rotate through several teams, learning about SQL, cloud computing and Agile delivery. A dedicated mentor will support you along the way. We value curiosity, clear communication, teamwork and a positive attitude far more than a perfect academic record.",
-        "expected_skills": [
-            "Java",
-            "Python",
-            "C++",
-            "SQL",
-            "cloud computing",
-            "Agile"
-        ],
-        "predicted_skills": [
-            "Java",
-            "Python",
-            "C++",
-            "SQL",
-            "cloud computing",
-            "Agile",
-            "clear communication",
-            "teamwork"
-        ],
-        "false_positives": [
-            "clear communication",
-            "teamwork"
-        ],
-        "false_negatives": []
-    },
-    {
         "id": 17,
         "description": "We are looking for a Quality Assurance Engineer to make sure every release meets a high standard. You will check new features through manual testing and build automated suites using Selenium and Playwright with TypeScript. API testing is carried out in Postman, performance testing is run with JMeter and defects are logged in Jira. You will run these suites inside our GitLab CI pipelines and work alongside developers to reproduce bugs. A basic understanding of SQL for validating records is required.",
         "expected_skills": [
@@ -398,20 +312,23 @@
             "SQL"
         ],
         "predicted_skills": [
+            "Selenium",
             "Playwright",
             "TypeScript",
             "Postman",
             "JMeter",
             "Jira",
+            "GitLab CI pipelines",
             "SQL"
         ],
-        "false_positives": [],
+        "false_positives": [
+            "gitlab ci pipelines"
+        ],
         "false_negatives": [
             "api testing",
             "gitlab ci",
             "manual testing",
-            "performance testing",
-            "selenium"
+            "performance testing"
         ]
     },
     {
@@ -444,12 +361,9 @@
             "Kubernetes",
             "Jenkins",
             "Python",
-            "Linux",
-            "advise teams on cost optimisation"
+            "Linux"
         ],
-        "false_positives": [
-            "advise teams on cost optimisation"
-        ],
+        "false_positives": [],
         "false_negatives": [
             "aws",
             "azure",
@@ -477,18 +391,21 @@
             "Python",
             "LangChain",
             "FastAPI",
+            "vector database",
             "Pinecone",
             "embeddings",
-            "semantic search",
+            "containerise",
             "Docker",
+            "Azure",
             "Git"
         ],
-        "false_positives": [],
+        "false_positives": [
+            "containerise"
+        ],
         "false_negatives": [
-            "azure",
             "large language models",
             "prompt engineering",
-            "vector database"
+            "semantic search"
         ]
     },
     {
@@ -522,6 +439,41 @@
         ]
     },
     {
+        "id": 23,
+        "description": "Our hardware team is searching for a Firmware Engineer to write the software that runs inside our smart home sensors. You will develop low level code in C and C++, and occasionally in Rust, for small embedded devices running FreeRTOS. The role involves working with communication protocols such as I2C, SPI and UART, and testing boards on the bench. Build and test automation is written in Python, code is managed in Git and development happens mostly on Linux. Familiarity with Bluetooth Low Energy is highly regarded.",
+        "expected_skills": [
+            "C",
+            "C++",
+            "Rust",
+            "FreeRTOS",
+            "I2C",
+            "SPI",
+            "UART",
+            "Python",
+            "Git",
+            "Linux",
+            "Bluetooth Low Energy"
+        ],
+        "predicted_skills": [
+            "smart home sensors",
+            "C",
+            "C++",
+            "Rust",
+            "FreeRTOS",
+            "I2C",
+            "SPI",
+            "UART",
+            "Python",
+            "Git",
+            "Linux",
+            "Bluetooth Low Energy"
+        ],
+        "false_positives": [
+            "smart home sensors"
+        ],
+        "false_negatives": []
+    },
+    {
         "id": 26,
         "description": "Our engineering team is offering a twelve week summer internship for students who are passionate about building real products. You will pair with an experienced mentor to ship features in a codebase written in Java and Spring Boot, with a web interface built in React and TypeScript. You will write tests with JUnit and Jest, track work in Jira and collaborate through Git and GitHub. Interns also get to see how releases are deployed using Docker and AWS. We are looking for strong problem solving ability and a genuine desire to learn, rather than previous industry experience.",
         "expected_skills": [
@@ -540,6 +492,7 @@
         "predicted_skills": [
             "Java",
             "Spring Boot",
+            "web interface",
             "React",
             "TypeScript",
             "JUnit",
@@ -548,13 +501,48 @@
             "Git",
             "GitHub",
             "Docker",
-            "AWS",
-            "problem solving ability"
+            "AWS"
         ],
         "false_positives": [
-            "problem solving ability"
+            "web interface"
         ],
         "false_negatives": []
+    },
+    {
+        "id": 27,
+        "description": "We are recruiting a Data Science Intern to support our customer insights team for six months. You will explore and clean datasets using Python, Pandas and NumPy, and build simple models with scikit-learn. Findings are shared through charts made with Matplotlib and notebooks written in Jupyter Notebook, so you will practise explaining results clearly. You will query our database with SQL and learn how statistics and hypothesis testing are used to back up business decisions. Current enrolment in a relevant university degree is required.",
+        "expected_skills": [
+            "Python",
+            "Pandas",
+            "NumPy",
+            "scikit-learn",
+            "Matplotlib",
+            "Jupyter Notebook",
+            "SQL",
+            "statistics",
+            "hypothesis testing"
+        ],
+        "predicted_skills": [
+            "Python",
+            "Pandas",
+            "NumPy",
+            "scikit-learn",
+            "Matplotlib",
+            "notebooks",
+            "Jupyter Notebook",
+            "database",
+            "SQL",
+            "statistics",
+            "university degree"
+        ],
+        "false_positives": [
+            "database",
+            "notebooks",
+            "university degree"
+        ],
+        "false_negatives": [
+            "hypothesis testing"
+        ]
     },
     {
         "id": 28,
@@ -574,6 +562,7 @@
             "CUDA"
         ],
         "predicted_skills": [
+            "retrieval augmented generation pipelines",
             "Python",
             "FastAPI",
             "PyTorch",
@@ -581,12 +570,14 @@
             "vector databases",
             "Weaviate",
             "Kubernetes",
+            "Google Cloud Platform",
             "Weights & Biases",
             "CUDA"
         ],
-        "false_positives": [],
+        "false_positives": [
+            "retrieval augmented generation pipelines"
+        ],
         "false_negatives": [
-            "google cloud platform",
             "large language models",
             "retrieval augmented generation"
         ]
@@ -611,6 +602,8 @@
         ],
         "predicted_skills": [
             "Computer Vision",
+            "warehouse robots",
+            "object detection",
             "PyTorch",
             "OpenCV",
             "ONNX",
@@ -623,10 +616,10 @@
             "linear algebra",
             "probability"
         ],
-        "false_positives": [],
-        "false_negatives": [
-            "object detection"
-        ]
+        "false_positives": [
+            "warehouse robots"
+        ],
+        "false_negatives": []
     },
     {
         "id": 30,
@@ -651,6 +644,7 @@
             "Apache Airflow",
             "Feast",
             "TensorFlow",
+            "Amazon Web Services",
             "Terraform",
             "Prometheus",
             "Grafana",
@@ -662,7 +656,6 @@
             "tensorflow"
         ],
         "false_negatives": [
-            "amazon web services",
             "machine learning",
             "model drift",
             "tensorflow serving"
@@ -689,19 +682,19 @@
         "predicted_skills": [
             "Splunk",
             "Microsoft Sentinel",
-            "malware analysis",
             "Nmap",
             "Nessus",
             "Python",
             "Bash",
             "TCP/IP",
             "Linux",
-            "OWASP Top 10"
+            "OWASP Top 10",
+            "CompTIA Security+"
         ],
         "false_positives": [],
         "false_negatives": [
-            "comptia security+",
             "incident response",
+            "malware analysis",
             "threat hunting"
         ]
     },
@@ -720,22 +713,23 @@
             "OSCP"
         ],
         "predicted_skills": [
+            "APIs",
             "Burp Suite",
             "Metasploit",
             "custom scripts",
             "Python",
             "SQL injection",
             "cross-site scripting",
-            "Android"
+            "AWS",
+            "Azure",
+            "Android",
+            "OSCP"
         ],
         "false_positives": [
+            "apis",
             "custom scripts"
         ],
-        "false_negatives": [
-            "aws",
-            "azure",
-            "oscp"
-        ]
+        "false_negatives": []
     },
     {
         "id": 33,
@@ -753,6 +747,7 @@
             "CSS"
         ],
         "predicted_skills": [
+            "wireframes",
             "Figma",
             "WCAG",
             "Adobe XD",
@@ -764,8 +759,7 @@
         "false_negatives": [
             "design system",
             "usability testing",
-            "user flows",
-            "wireframes"
+            "user flows"
         ]
     },
     {
@@ -786,14 +780,9 @@
             "affinity diagrams",
             "Miro",
             "Excel",
-            "SPSS",
-            "writing skills",
-            "empathy for users"
+            "SPSS"
         ],
-        "false_positives": [
-            "empathy for users",
-            "writing skills"
-        ],
+        "false_positives": [],
         "false_negatives": [
             "user interviews"
         ]
@@ -819,14 +808,13 @@
             "3D mathematics",
             "shaders",
             "HLSL",
-            "Perforce"
+            "Perforce",
+            "Agile"
         ],
         "false_positives": [
             "shaders"
         ],
-        "false_negatives": [
-            "agile"
-        ]
+        "false_negatives": []
     },
     {
         "id": 36,
@@ -850,7 +838,6 @@
             "Laravel",
             "MySQL",
             "Redis",
-            "fix bugs",
             "Vue.js",
             "Bootstrap",
             "Git",
@@ -858,9 +845,7 @@
             "WordPress",
             "WooCommerce"
         ],
-        "false_positives": [
-            "fix bugs"
-        ],
+        "false_positives": [],
         "false_negatives": [
             "rest apis",
             "ubuntu"
@@ -887,13 +872,13 @@
             "Go",
             "Python",
             "Kubernetes",
+            "Google Cloud Platform",
             "Terraform",
             "Helm",
             "Linux"
         ],
         "false_positives": [],
         "false_negatives": [
-            "google cloud platform",
             "service level objectives"
         ]
     },
@@ -917,9 +902,12 @@
             "Apache Airflow",
             "dbt",
             "Git",
-            "Apache Kafka"
+            "Apache Kafka",
+            "reports"
         ],
-        "false_positives": [],
+        "false_positives": [
+            "reports"
+        ],
         "false_negatives": [
             "etl"
         ]

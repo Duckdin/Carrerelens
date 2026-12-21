@@ -27,8 +27,13 @@ def main():
     # fine tune gliner model with 200 steps (taking 200 data to train only) 
     benchmark_model(dataset, "Fine-tuned Small with 200 steps", "./models/gliner_200_steps")
 
-    # fine tune gliner model with 300 steps (taking 300 data to train only) 
+    # # # fine tune gliner model with 300 steps (taking 300 data to train only) 
     benchmark_model(dataset, "Fine-tuned Small with 300 steps", "./models/gliner_300_steps")
+
+    benchmark_model(dataset, "Fine-tuned Small with 1000 steps", "./models/gliner_1000_steps")
+
+    benchmark_model(dataset, "Fine-tuned Small with 2000 steps", "./models/gliner_2000_steps")
+    
 
 
     #-----------------------------------------------------------------------------------------------
@@ -36,18 +41,22 @@ def main():
     #-----------------------------------------------------------------------------------------------
 
     # Error analysis for the 200-step model
-    errors_200 = analyse_model_errors(dataset, "./models/gliner_200_steps", 0.3)
+    errors_200 = analyse_model_errors(dataset, "./models/gliner_200_steps", 0.1)
     generate_report("gliner_200_steps_errors.json", errors_200)
 
     # Error analysis for the 300-step model
-    errors_300 = analyse_model_errors(dataset, "./models/gliner_300_steps", 0.5)
+    errors_300 = analyse_model_errors(dataset, "./models/gliner_300_steps", 0.1)
     generate_report("gliner_300_steps_errors.json", errors_300)
+
+    # Error analysis for the 300-step model
+    errors_1000 = analyse_model_errors(dataset, "./models/gliner_1000_steps", 0.6)
+    generate_report("gliner_1000_steps_errors.json", errors_1000)
 
 
 def benchmark_model(dataset, name, path):
     model = GLiNER.from_pretrained(path)
 
-    thresholds = [0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
+    thresholds = [0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.55 ,0.6, 0.7, 0.8, 0.9]
     labels = ["skill", "knowledge"]
 
     for threshold in thresholds:
@@ -58,7 +67,8 @@ def benchmark_model(dataset, name, path):
                 description,
                 threshold=threshold,
                 labels=labels,
-                model_override=model
+                model_override=model,
+                ignore_labels=("skill",) # the "skill" label is the whole activity (e.g. "design and maintain ETL pipelines"), only keep "knowledge"
             )
         )
 
@@ -89,7 +99,8 @@ def analyse_model_errors(dataset, model_path, threshold):
             description,
             threshold=threshold,
             labels=labels,
-            model_override=model
+            model_override=model,
+            ignore_labels=("skill",)
         )
     )
 
