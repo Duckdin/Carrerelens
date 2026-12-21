@@ -1,8 +1,11 @@
-"""Benchmark the two CareerLens checkpoints after filtering out skill predictions.
+"""Compare the current CareerLens ensemble with a 300-step primary model.
 
-Place next to evaluation.py and the version of gliner_extractor.py with ignore_labels.
-    python benchmark_ensemble_v2.py
-    python benchmark_ensemble_v2.py --dataset dataset/skill_holdout.json
+Run beside evaluation.py and gliner_extractor.py with the three local checkpoints.
+    python benchmark_ensemble_v3.py
+    python benchmark_ensemble_v3.py --split-after 39
+    python benchmark_ensemble_v3.py --dataset dataset/skill_holdout.json
+
+The optional split uses file order and only reports scores. No examples are trained on.
 """
 
 import argparse
@@ -12,19 +15,55 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parent
+THRESHOLDS = {200: 0.10, 300: 0.10, 1000: 0.60}
 LABELS = ["skill", "knowledge"]
 IGNORE_LABELS = ("skill",)
 
+# The first checkpoint supplies all its predictions. Others supply short additions.
+BASELINE = "200 + 1000"
+METHODS = {
+    "200": (200,),
+    "300": (300,),
+    "1000": (1000,),
+    BASELINE: (200, 1000),
+    "300 + 1000": (300, 1000),
+    "300 + 200": (300, 200),
+    "200 + 1000 + 300": (200, 1000, 300),
+    "300 + 200 + 1000": (300, 200, 1000),
+}
 
-def predict_jobs(descriptions, steps, threshold):
-    """Run one checkpoint once per unique ad, keeping only knowledge entities."""
+
+def merge_skills(primary, *helpers):
+    """Apply the same 'skip expansions' rule to each helper independently."""
+    skills = {}
+    for skill in primary:
+        text = " ".join(skill.split())
+        if text:
+            skills.setdefault(text.casefold(), text)
+
+    # Freeze these keys so changing helper order cannot block a valid addition.
+    primary_keys = set(skills)
+    for helper in helpers:
+        for skill in helper:
+            words = skill.split()
+            if not 1 <= len(words) <= 2:
+                continue
+            # For example, skip "Python scripts" when the primary found "Python".
+            if len(words) == 2 and words[0].casefold() in primary_keys:
+                continue
+            text = " ".join(words)
+            skills.setdefault(text.casefold(), text)
+    return list(skills.values())
+
+
+def predict_jobs(texts, steps):
+    """Load one saved checkpoint and predict once per unique description."""
     from gliner import GLiNER
     from gliner_extractor import extract_skills_gliner
 
     checkpoint = ROOT / "models" / f"gliner_{steps}_steps"
-    if not checkpoint.is_dir():
-        raise SystemExit(f"Missing local checkpoint at {checkpoint}")
-    print(f"Running {steps} steps at threshold {threshold:g} ...", flush=True)
+    threshold = THRESHOLDS[steps]
+    print(f"Running {steps} steps at threshold {threshold:.2f} ...", flush=True)
     model = GLiNER.from_pretrained(str(checkpoint))
     model.eval()
     return {
@@ -35,43 +74,46 @@ def predict_jobs(descriptions, steps, threshold):
             model_override=model,
             ignore_labels=IGNORE_LABELS,
         )
-        for text in descriptions
+        for text in texts
     }
 
 
-def merge_skills(primary, secondary, *, skip_expansions=False):
-    """Keep all 200-step predictions. Limit only new 1,000-step additions."""
-    skills = {}
-    for value in primary:
-        text = " ".join(value.split())
-        if text:
-            skills.setdefault(text.casefold(), text)
+def make_predictions(texts):
+    # Keep the predictions in memory, loading one model at a time.
+    runs = {steps: predict_jobs(texts, steps) for steps in THRESHOLDS}
+    return {
+        name: {text: merge_skills(*(runs[n][text] for n in steps)) for text in texts}
+        for name, steps in METHODS.items()
+    }
 
-    # Only compare against the original primary set, so input order doesn't matter.
-    primary_keys = set(skills)
-    for value in secondary:
-        words = value.split()
-        if not 1 <= len(words) <= 2:
-            continue
-        # Optional experiment. If Python is already present, skip "Python scripts".
-        # This may also suppress legitimate product names like "TensorFlow Serving".
-        if skip_expansions and len(words) == 2 and words[0].casefold() in primary_keys:
-            continue
-        text = " ".join(words)
-        skills.setdefault(text.casefold(), text)
-    return list(skills.values())
+
+def compare(dataset, predictions, title):
+    from evaluation import evaluate_dataset
+
+    scores = {}
+    for name, by_text in predictions.items():
+        result = evaluate_dataset(dataset, by_text.__getitem__)
+        # Ignore timings here because the evaluator is reading cached predictions.
+        scores[name] = {k: result[k] for k in ("TP", "FP", "FN", "precision", "recall", "F1")}
+
+    print(f"\n{title} ({len(dataset)} ads) | First number = primary checkpoint")
+    print("Method               TP   FP   FN  Precision  Recall       F1   vs current")
+    for name, row in scores.items():
+        diff = 100 * (row["F1"] - scores[BASELINE]["F1"])
+        row["delta_f1_points"] = diff
+        print(f"{name:<18} {row['TP']:4} {row['FP']:4} {row['FN']:4}"
+              f" {row['precision']:>10.2%} {row['recall']:>7.2%} {row['F1']:>8.2%}"
+              f" {diff:>+8.2f} pp")
+    return scores
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--base-threshold", type=float, default=0.10, help="200-step threshold")
-    parser.add_argument("--second-threshold", type=float, default=0.60, help="1,000-step threshold")
-    parser.add_argument("--dataset", type=Path, help="Labelled job ads in CareerLens JSON format")
+    parser.add_argument("--dataset", type=Path, help="Optional labelled CareerLens JSON file")
+    parser.add_argument("--split-after", type=int, help="Also score the first N ads and the rest separately")
     args = parser.parse_args()
-    if not all(0 <= t <= 1 for t in (args.base_threshold, args.second_threshold)):
-        parser.error("Thresholds must be between 0 and 1.")
 
-    from evaluation import evaluate_dataset, error_analysis, load_dataset
+    from evaluation import error_analysis, load_dataset
 
     if args.dataset:
         dataset = json.loads(args.dataset.read_text(encoding="utf-8-sig"))
@@ -81,57 +123,50 @@ def main():
         isinstance(job, dict) and isinstance(job.get("description"), str)
         and isinstance(job.get("expected_skills"), list) for job in dataset
     ):
-        parser.error("Supply a nonempty list of jobs with description and expected_skills.")
+        parser.error("Supply a nonempty list of ads with description and expected_skills.")
+    cut = args.split_after
+    if cut is not None and not 0 < cut < len(dataset):
+        parser.error("--split-after must leave at least one ad in each group.")
+    for steps in THRESHOLDS:
+        checkpoint = ROOT / "models" / f"gliner_{steps}_steps"
+        if not checkpoint.is_dir():
+            parser.error(f"Missing local checkpoint at {checkpoint}")
 
-    # The model and the merge rules never receive the expected answers.
+    # Gold skills are used only for scoring and error analysis, never for extraction.
     texts = list(dict.fromkeys(job["description"] for job in dataset))
-    primary = predict_jobs(texts, 200, args.base_threshold)
-    secondary = predict_jobs(texts, 1000, args.second_threshold)
-    short = {text: merge_skills(primary[text], secondary[text]) for text in texts}
-    guarded = {
-        text: merge_skills(primary[text], secondary[text], skip_expansions=True)
-        for text in texts
-    }
-    methods = {
-        "200 steps": primary,
-        "1000 steps": secondary,
-        "Short additions": short,
-        "Skip expansions": guarded,
-    }
-    scores = {}
-    print(f"\n{len(dataset)} ads | Prompt {LABELS} | Ignoring {IGNORE_LABELS}")
-    print("Method              TP   FP   FN  Precision   Recall       F1")
-    for name, predictions in methods.items():
-        result = evaluate_dataset(dataset, predictions.__getitem__)
-        # Cached lookups don't measure inference speed.
-        scores[name] = {k: result[k] for k in ("TP", "FP", "FN", "precision", "recall", "F1")}
-        print(f"{name:<17} {result['TP']:4} {result['FP']:4} {result['FN']:4}"
-              f" {result['precision']:>10.2%} {result['recall']:>8.2%} {result['F1']:>8.2%}")
+    predictions = make_predictions(texts)
+    scores = compare(dataset, predictions, "All ads")
+    groups = {}
+    if cut is not None:
+        groups["first"] = compare(dataset[:cut], predictions, "First group")
+        groups["remaining"] = compare(dataset[cut:], predictions, "Remaining group")
 
-    # Keep every prediction, including ads with no errors, for future comparisons.
     report = {
         "dataset": str(args.dataset) if args.dataset else "default validation set",
         "jobs": len(dataset),
+        "thresholds": THRESHOLDS,
         "labels": LABELS,
         "ignore_labels": IGNORE_LABELS,
-        "thresholds": {"200": args.base_threshold, "1000": args.second_threshold},
-        "max_words_for_additions": 2,
+        "baseline": BASELINE,
+        "methods_primary_first": METHODS,
         "scores": scores,
+        "split_after": cut,
+        "group_scores": groups,
         "predictions": [
             {"id": job.get("id", i),
-             **{name: values[job["description"]] for name, values in methods.items()}}
+             **{name: by_text[job["description"]] for name, by_text in predictions.items()}}
             for i, job in enumerate(dataset, 1)
         ],
         "errors": {
-            name: error_analysis(dataset, predictions.__getitem__)
-            for name, predictions in methods.items()
+            name: error_analysis(dataset, by_text.__getitem__)
+            for name, by_text in predictions.items()
         },
     }
     folder = ROOT / "results_gliner_ensemble"
     folder.mkdir(exist_ok=True)
-    output = folder / f"ensemble_v2_{datetime.now():%Y%m%d_%H%M%S_%f}.json"
-    output.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
-    print(f"Saved scores, predictions and errors to {output}")
+    path = folder / f"ensemble_v3_{datetime.now():%Y%m%d_%H%M%S_%f}.json"
+    path.write_text(json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"\nSaved scores, predictions and errors to {path}")
 
 
 if __name__ == "__main__":
