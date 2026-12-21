@@ -1,6 +1,6 @@
 from gliner import GLiNER
 from evaluation import load_dataset, evaluate_dataset, error_analysis
-from gliner_extractor import extract_skills_gliner
+from gliner_extractor import extract_skills_gliner, BEST_LABELS, BEST_LABELS_V2, LABELS
 from pathlib import Path
 import json
 
@@ -12,23 +12,11 @@ def main():
 
 
     #-----------------------------------------------------------------------------------------------
-    # Testing the accuracy between the pretrained gliner model vs fine tune gliner model with training
+    # Testing the accuracy of the the 200 steps gliner model with additional labels
     #-----------------------------------------------------------------------------------------------
-
-    # pretrained gliner model small
-    benchmark_model(dataset, "Pretrained Small", "gliner-community/gliner_small-v2.5")
-
-    # fine tune gliner model with 20 step (taking 20 data to train)
-    benchmark_model(dataset, "Fine-tuned Small with 20 steps", "./models/gliner_smoke_test")
-
-    # fine tune gliner model with 100 steps (taking 100 data to train only) 
-    benchmark_model(dataset, "Fine-tuned Small with 100 steps", "./models/gliner_100_steps")
 
     # fine tune gliner model with 200 steps (taking 200 data to train only) 
     benchmark_model(dataset, "Fine-tuned Small with 200 steps", "./models/gliner_200_steps")
-
-    # fine tune gliner model with 300 steps (taking 300 data to train only) 
-    benchmark_model(dataset, "Fine-tuned Small with 300 steps", "./models/gliner_300_steps")
 
 
     #-----------------------------------------------------------------------------------------------
@@ -36,21 +24,33 @@ def main():
     #-----------------------------------------------------------------------------------------------
 
     # Error analysis for the 200-step model
-    errors_200 = analyse_model_errors(dataset, "./models/gliner_200_steps", 0.3)
-    generate_report("gliner_200_steps_errors.json", errors_200)
-
-    # Error analysis for the 300-step model
-    errors_300 = analyse_model_errors(dataset, "./models/gliner_300_steps", 0.5)
-    generate_report("gliner_300_steps_errors.json", errors_300)
+    # errors_200 = analyse_model_errors(dataset, "./models/gliner_200_steps", 0.3)
+    # generate_report("gliner_200_steps_errors.json", errors_200)
 
 
 def benchmark_model(dataset, name, path):
     model = GLiNER.from_pretrained(path)
 
-    thresholds = [0.05, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8]
-    labels = ["skill", "knowledge"]
+    threshold = 0.275
 
-    for threshold in thresholds:
+    baseline = ["skill", "knowledge"]
+
+    best_large_labels = LABELS + [
+        "job title",
+        "operating system"
+    ]
+
+    label_experiments = {
+        "Baseline": baseline,
+        "Experiment 1": BEST_LABELS,
+        "Experiment 2": BEST_LABELS_V2,
+        "Experiment 3": best_large_labels,
+        "Experiment 4": baseline + BEST_LABELS,
+        "Experiment 5": baseline + BEST_LABELS_V2,
+        "Experiment 6": baseline + best_large_labels
+    }
+
+    for experiment, labels in label_experiments.items():
 
         results = evaluate_dataset(
             dataset,
@@ -62,7 +62,7 @@ def benchmark_model(dataset, name, path):
             )
         )
 
-        print(f"\n===== {name} Threshold: {threshold} =====")
+        print(f"\n===== {name} | {experiment} =====")
 
         for metric, value in results.items():
             print(f"{metric}: {value}")
